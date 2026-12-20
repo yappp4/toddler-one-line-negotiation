@@ -9,7 +9,7 @@ A tiny Node program that writes one toddler negotiation line — three peas trad
 ## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/tmp/out node main.mjs
+MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
 cat /tmp/out/entry.txt
 ```
 
